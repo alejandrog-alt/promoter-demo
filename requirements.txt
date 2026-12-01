@@ -1,0 +1,14 @@
+# CPU-only PyTorch (much smaller to install; Streamlit Cloud has no GPU)
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+# same version as on my laptop, so the .joblib files open the same way
+scikit-learn==1.9.1
+tokenizers
+joblib
+numpy
+pandas
+streamlit
+# for the DNABERT-2 models (downloaded from Hugging Face)
+transformers==4.51.3
+einops
+huggingface_hub
