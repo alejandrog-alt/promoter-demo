@@ -15,7 +15,7 @@ import streamlit as st
 
 HERE = Path(__file__).parent
 SMALL_DIR = HERE / "models"   # small models, stored in this GitHub repo
-HF_REPO = ""                  # e.g. "your-username/promoter-models" -> adds the 2 DNABERT-2 models
+HF_REPO = "alejandrog-alt/promoter-models"                  # e.g. "your-username/promoter-models" -> adds the 2 DNABERT-2 models
 
 # My 7 models: the best on dev of each type, and one BiLSTM per tokenizer (dropdown order)
 KEEP = ["dnabert2_finetuned_lr3e-5", "bilstm_char_lr5e-4", "dnabert2_frozen_logreg_C0.01",
